@@ -1,0 +1,130 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+.container{
+width:100%;
+height:100vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 120px;
+}
+
+/* LEFT */
+
+.left{
+width:45%;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* RIGHT */
+
+.right{
+width:55%;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* Lamp */
+
+.lamp-wrapper{
+position:relative;
+width:300px;
+height:650px;
+}
+
+/* Wire */
+
+.wire{
+position:absolute;
+left:149px;
+top:0;
+width:3px;
+height:180px;
+background:#8c8c8c;
+}
+
+/* Rope */
+
+.rope{
+position:absolute;
+left:188px;
+top:175px;
+width:3px;
+height:70px;
+background:#d9c58c;
+cursor:pointer;
+z-index:20;
+}
+
+.rope::after{
+content:"";
+position:absolute;
+bottom:-10px;
+left:-5px;
+width:12px;
+height:12px;
+background:#d9c58c;
+border-radius:50%;
+}
+
+/* Shade */
+
+.shade{
+position:absolute;
+top:180px;
+left:95px;
+width:110px;
+height:70px;
+background:linear-gradient(#333,#1a1a1a);
+border-radius:0 0 80px 80px;
+box-shadow:
+0 5px 15px rgba(0,0,0,.6),
+inset 0 -10px 15px rgba(255,255,255,.08);
+}
+
+/* Bulb */
+
+.bulb{
+position:absolute;
+top:215px;
+left:138px;
+width:24px;
+height:24px;
+border-radius:50%;
+background:#ffd84d;
+box-shadow:
+0 0 15px #ffd84d,
+0 0 35px #ffd84d,
+0 0 70px rgba(255,220,100,.9);
+z-index:5;
+}
+
+/* Light Cone */
+
+.light{
+position:absolute;
+top:225px;
+left:-70px;
+width:430px;
+height:450px;
+
+clip-path:polygon(50% 0%,100% 100%,0% 100%);
+
+background:linear-gradient(
+to bottom,
+rgba(255,230,120,.85),
+rgba(255,220,120,.28),
+transparent
+);
+
+filter:blur(35px);
+
+z-index:1;
+}

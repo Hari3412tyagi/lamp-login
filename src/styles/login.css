@@ -1,0 +1,66 @@
+.login-card{
+    width:360px;
+    padding:35px;
+    border-radius:20px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.15);
+    box-shadow:0 20px 50px rgba(0,0,0,.4);
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.login-card h2{
+    color:#fff;
+    text-align:center;
+}
+
+.login-card p{
+    color:#bdbdbd;
+    text-align:center;
+}
+
+.login-card input{
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#1d1d1d;
+    color:white;
+    font-size:15px;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+    font-size:14px;
+}
+
+.row a{
+    color:#8f7cff;
+    text-decoration:none;
+}
+
+.login-card button{
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.login-card button:first-of-type{
+    background:#6C63FF;
+    color:white;
+}
+
+.google-btn{
+    background:white;
+}
+
+.divider{
+    text-align:center;
+    color:#999;
+}
